@@ -1,110 +1,110 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T13:04:13.552840+00:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T06:12:21.538048+00:00",
  "models": [
   {
-   "keyword": "Qwen/Qwen3.8-27B",
-   "score": 20938,
-   "desc": "4,634,656 downloads · 20938 likes",
-   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-   "source": "huggingface"
-  },
-  {
-   "keyword": "Lightricks/LTX-2.5",
-   "score": 13994,
-   "desc": "3,030,400 downloads · 13994 likes",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "source": "huggingface"
-  },
-  {
-   "keyword": "thinkingmachines/Inkling-2-Mini",
-   "score": 4089,
-   "desc": "300,528 downloads · 4089 likes",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-   "source": "huggingface"
-  },
-  {
    "keyword": "Qwen/Qwen4-35B-A3B",
-   "score": 3091,
-   "desc": "12 downloads · 3091 likes",
+   "score": 4482,
+   "desc": "33,535 downloads · 4482 likes",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "source": "huggingface"
   },
   {
+   "keyword": "thinkingmachines/Inkling-2-Mini",
+   "score": 3976,
+   "desc": "326,255 downloads · 3976 likes",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "source": "huggingface"
+  },
+  {
    "keyword": "Amazon-FMR/Ergo",
-   "score": 2130,
-   "desc": "10,312 downloads · 2130 likes",
+   "score": 2267,
+   "desc": "17,772 downloads · 2267 likes",
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
    "source": "huggingface"
   },
   {
-   "keyword": "unsloth/Inkling-2-Mini-GGUF",
-   "score": 1780,
-   "desc": "5,151,924 downloads · 1780 likes",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-   "source": "huggingface"
-  },
-  {
    "keyword": "baidu/Unlimited-SVG",
-   "score": 1704,
-   "desc": "20,060 downloads · 1704 likes",
+   "score": 1831,
+   "desc": "23,118 downloads · 1831 likes",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
    "source": "huggingface"
   },
   {
-   "keyword": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "score": 1192,
-   "desc": "962,541 downloads · 1192 likes",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "source": "huggingface"
-  },
-  {
    "keyword": "unsloth/Qwen4-35B-A3B-GGUF",
-   "score": 917,
-   "desc": "0 downloads · 917 likes",
+   "score": 1502,
+   "desc": "3,578,373 downloads · 1502 likes",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "source": "huggingface"
   },
   {
+   "keyword": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "score": 1246,
+   "desc": "1,053,547 downloads · 1246 likes",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "huggingface"
+  },
+  {
    "keyword": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "score": 682,
-   "desc": "7,870 downloads · 682 likes",
+   "score": 727,
+   "desc": "8,980 downloads · 727 likes",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
    "source": "huggingface"
   },
   {
-   "keyword": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "score": 522,
-   "desc": "261,617 downloads · 522 likes",
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "keyword": "openbmb/MiniCPM5-15B-A2.5B",
+   "score": 670,
+   "desc": "3,773 downloads · 670 likes",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
    "source": "huggingface"
   },
   {
    "keyword": "google/cellgemma-e4b",
-   "score": 454,
-   "desc": "6,108 downloads · 454 likes",
+   "score": 522,
+   "desc": "11,348 downloads · 522 likes",
    "url": "https://huggingface.co/google/cellgemma-e4b",
    "source": "huggingface"
   },
   {
    "keyword": "ibm-granite/granite-docling-v2-2b",
-   "score": 448,
-   "desc": "6,054 downloads · 448 likes",
+   "score": 510,
+   "desc": "9,540 downloads · 510 likes",
    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "source": "huggingface"
+  },
+  {
+   "keyword": "Qwen/Qwen4-35B-A3B-FP8",
+   "score": 451,
+   "desc": "18,379 downloads · 451 likes",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "source": "huggingface"
+  },
+  {
+   "keyword": "poseljacob/Inkling-2-Mini-tweet-v5",
+   "score": 380,
+   "desc": "0 downloads · 380 likes",
+   "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+   "source": "huggingface"
+  },
+  {
+   "keyword": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "score": 335,
+   "desc": "63,594 downloads · 335 likes",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "source": "huggingface"
   }
  ],
  "datasets": [
   {
    "keyword": "📊 Vyber07/cyber-security",
-   "score": 2478,
+   "score": 2541,
    "desc": "Trending Dataset",
    "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
    "source": "huggingface"
   },
   {
    "keyword": "📊 nvidia/simready-assets",
-   "score": 1881,
+   "score": 1931,
    "desc": "Trending Dataset",
    "url": "https://huggingface.co/datasets/nvidia/simready-assets",
    "source": "huggingface"
@@ -284,20 +284,6 @@
  ],
  "products": [
   {
-   "keyword": "Dots for ChatGPT Plus",
-   "score": 0,
-   "desc": "",
-   "url": "https://www.producthunt.com/products/dots-by-openai",
-   "source": "producthunt"
-  },
-  {
-   "keyword": "MAI Transcribe 2.5",
-   "score": 0,
-   "desc": "",
-   "url": "https://www.producthunt.com/products/mai-image-2-3",
-   "source": "producthunt"
-  },
-  {
    "keyword": "Google Search Console AI Insights",
    "score": 0,
    "desc": "",
@@ -380,44 +366,51 @@
  "repos": [
   {
    "keyword": "sponsors/mattpocock",
-   "score": 743,
+   "score": 694,
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/sponsors/mattpocock",
    "source": "github"
   },
   {
    "keyword": "thesysdev/openui",
-   "score": 222,
+   "score": 231,
    "desc": "The Open Standard for Generative UI",
    "url": "https://github.com/thesysdev/openui",
    "source": "github"
   },
   {
    "keyword": "TauricResearch/TradingAgents",
-   "score": 212,
+   "score": 215,
    "desc": "TradingAgents: Towards Agentic Finance Research",
    "url": "https://github.com/TauricResearch/TradingAgents",
    "source": "github"
   },
   {
    "keyword": "ChromeDevTools/chrome-devtools-mcp",
-   "score": 156,
+   "score": 158,
    "desc": "Chrome DevTools for coding agents",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "source": "github"
   },
   {
    "keyword": "ravindu644/Droidspaces-OSS",
-   "score": 134,
+   "score": 135,
    "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perform",
    "url": "https://github.com/ravindu644/Droidspaces-OSS",
    "source": "github"
   },
   {
    "keyword": "sponsors/Infisical",
-   "score": 102,
+   "score": 66,
    "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "url": "https://github.com/sponsors/Infisical",
+   "source": "github"
+  },
+  {
+   "keyword": "BitterSecurity/Decepticon",
+   "score": 28,
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
    "source": "github"
   }
  ],
@@ -566,140 +559,140 @@
  "skills": [
   {
    "keyword": "⚡ mattpocock/skills",
-   "score": 338991,
+   "score": 339755,
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/mattpocock/skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ obra/superpowers",
-   "score": 332603,
+   "score": 332933,
    "desc": "An agentic skills framework & software development methodology that works.",
    "url": "https://github.com/obra/superpowers",
    "source": "skills"
   },
   {
    "keyword": "⚡ affaan-m/ECC",
-   "score": 316270,
+   "score": 316691,
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
    "url": "https://github.com/affaan-m/ECC",
    "source": "skills"
   },
   {
    "keyword": "⚡ anthropics/skills",
-   "score": 204252,
+   "score": 204478,
    "desc": "Public repository for Agent Skills",
    "url": "https://github.com/anthropics/skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ Shubhamsaboo/awesome-llm-apps",
-   "score": 146845,
+   "score": 146913,
    "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "source": "skills"
   },
   {
    "keyword": "⚡ Leonxlnx/taste-skill",
-   "score": 125451,
+   "score": 125686,
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "url": "https://github.com/Leonxlnx/taste-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ JuliusBrussee/caveman",
-   "score": 124825,
+   "score": 124947,
    "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "url": "https://github.com/JuliusBrussee/caveman",
    "source": "skills"
   },
   {
    "keyword": "⚡ addyosmani/agent-skills",
-   "score": 122556,
+   "score": 122711,
    "desc": "Production-grade engineering skills for AI coding agents.",
    "url": "https://github.com/addyosmani/agent-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ tt-a1i/archify",
-   "score": 103220,
+   "score": 103427,
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro",
    "url": "https://github.com/tt-a1i/archify",
    "source": "skills"
   },
   {
    "keyword": "⚡ bytedance/deer-flow",
-   "score": 86128,
+   "score": 86140,
    "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and ",
    "url": "https://github.com/bytedance/deer-flow",
    "source": "skills"
   },
   {
    "keyword": "⚡ OpenMontageInc/OpenMontage",
-   "score": 85479,
+   "score": 85595,
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn",
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "source": "skills"
   },
   {
    "keyword": "⚡ cloudflare/security-audit-skill",
-   "score": 82228,
+   "score": 82381,
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "url": "https://github.com/cloudflare/security-audit-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ mvanhorn/last30days-skill",
-   "score": 80525,
+   "score": 80775,
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ blader/humanizer",
-   "score": 76914,
+   "score": 77151,
    "desc": "Agent skill that removes signs of AI-generated writing from text",
    "url": "https://github.com/blader/humanizer",
    "source": "skills"
   },
   {
-   "keyword": "⚡ coreyhaines31/marketingskills",
-   "score": 64278,
-   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "url": "https://github.com/coreyhaines31/marketingskills",
-   "source": "skills"
-  },
-  {
    "keyword": "⚡ ayghri/i-have-adhd",
-   "score": 64169,
+   "score": 64417,
    "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "url": "https://github.com/ayghri/i-have-adhd",
    "source": "skills"
   },
   {
+   "keyword": "⚡ coreyhaines31/marketingskills",
+   "score": 64407,
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "source": "skills"
+  },
+  {
    "keyword": "⚡ K-Dense-AI/scientific-agent-skills",
-   "score": 59536,
+   "score": 59591,
    "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ski",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ hesreallyhim/awesome-claude-code",
-   "score": 59364,
+   "score": 59400,
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from th",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "source": "skills"
   },
   {
    "keyword": "⚡ obsidianmd/obsidian-skills",
-   "score": 56213,
+   "score": 56282,
    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ sickn33/agentic-awesome-skills",
-   "score": 50822,
+   "score": 50841,
    "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan p",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "source": "skills"
@@ -707,16 +700,7 @@
  ],
  "keywords": [
   {
-   "word": "Qwen3.8-27B",
-   "count": 1,
-   "sources": [
-    "HF"
-   ],
-   "cross": false,
-   "score": 20
-  },
-  {
-   "word": "LTX-2.5",
+   "word": "Qwen4-35B-A3B",
    "count": 1,
    "sources": [
     "HF"
@@ -726,6 +710,15 @@
   },
   {
    "word": "Inkling-2-Mini",
+   "count": 1,
+   "sources": [
+    "HF"
+   ],
+   "cross": false,
+   "score": 20
+  },
+  {
+   "word": "Ergo",
    "count": 1,
    "sources": [
     "HF"
@@ -810,24 +803,6 @@
    "count": 1,
    "sources": [
     "GitHub"
-   ],
-   "cross": false,
-   "score": 0
-  },
-  {
-   "word": "Dots for ChatGPT Plus",
-   "count": 1,
-   "sources": [
-    "PH"
-   ],
-   "cross": false,
-   "score": 0
-  },
-  {
-   "word": "MAI Transcribe 2.5",
-   "count": 1,
-   "sources": [
-    "PH"
    ],
    "cross": false,
    "score": 0
