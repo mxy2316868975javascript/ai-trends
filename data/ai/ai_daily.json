@@ -1,110 +1,110 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T13:49:43.606705+00:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T13:47:33.824770+00:00",
  "models": [
   {
    "keyword": "Lightricks/LTX-2.5",
-   "score": 15169,
-   "desc": "3,148,309 downloads · 15169 likes",
+   "score": 15300,
+   "desc": "3,191,351 downloads · 15300 likes",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "source": "huggingface"
   },
   {
    "keyword": "Qwen/Qwen4-35B-A3B",
-   "score": 8286,
-   "desc": "244,580 downloads · 8286 likes",
+   "score": 8756,
+   "desc": "269,386 downloads · 8756 likes",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "source": "huggingface"
   },
   {
    "keyword": "unsloth/Qwen4-35B-A3B-GGUF",
-   "score": 3332,
-   "desc": "24,144,575 downloads · 3332 likes",
+   "score": 3521,
+   "desc": "26,277,564 downloads · 3521 likes",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "source": "huggingface"
   },
   {
    "keyword": "baidu/Unlimited-SVG",
-   "score": 3120,
-   "desc": "36,815 downloads · 3120 likes",
+   "score": 3183,
+   "desc": "38,963 downloads · 3183 likes",
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
    "source": "huggingface"
   },
   {
-   "keyword": "Amazon-FMR/Ergo",
-   "score": 3003,
-   "desc": "43,114 downloads · 3003 likes",
-   "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "source": "huggingface"
-  },
-  {
    "keyword": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "score": 2832,
-   "desc": "7,178,563 downloads · 2832 likes",
+   "score": 3176,
+   "desc": "8,804,525 downloads · 3176 likes",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "source": "huggingface"
   },
   {
+   "keyword": "Amazon-FMR/Ergo",
+   "score": 3070,
+   "desc": "48,112 downloads · 3070 likes",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "huggingface"
+  },
+  {
    "keyword": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "score": 1598,
-   "desc": "2,793,716 downloads · 1598 likes",
+   "score": 1855,
+   "desc": "3,618,347 downloads · 1855 likes",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "source": "huggingface"
   },
   {
-   "keyword": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-   "score": 1422,
-   "desc": "349,429 downloads · 1422 likes",
-   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "keyword": "Nanbeige/Nanbeige4.3-3B",
+   "score": 1175,
+   "desc": "8,899 downloads · 1175 likes",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "source": "huggingface"
+  },
+  {
+   "keyword": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "score": 947,
+   "desc": "4,930,537 downloads · 947 likes",
+   "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
    "source": "huggingface"
   },
   {
    "keyword": "strata-engine/Qwen4-35B-A3B-Strata",
-   "score": 865,
-   "desc": "1,458,348 downloads · 865 likes",
+   "score": 922,
+   "desc": "1,617,272 downloads · 922 likes",
    "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
    "source": "huggingface"
   },
   {
    "keyword": "CohereLabs/cohere-transcribe-2.0",
-   "score": 811,
-   "desc": "18,559 downloads · 811 likes",
+   "score": 895,
+   "desc": "23,495 downloads · 895 likes",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
    "source": "huggingface"
   },
   {
    "keyword": "ideogram-ai/Ideogram-4.6-dev",
-   "score": 734,
-   "desc": "3,749 downloads · 734 likes",
+   "score": 871,
+   "desc": "5,285 downloads · 871 likes",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "source": "huggingface"
   },
   {
-   "keyword": "Nanbeige/Nanbeige4.3-3B",
-   "score": 680,
-   "desc": "5,992 downloads · 680 likes",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "keyword": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "score": 668,
+   "desc": "226,219 downloads · 668 likes",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
    "source": "huggingface"
   },
   {
    "keyword": "GensPI/Vidu-S3",
-   "score": 558,
-   "desc": "0 downloads · 558 likes",
+   "score": 603,
+   "desc": "0 downloads · 603 likes",
    "url": "https://huggingface.co/GensPI/Vidu-S3",
-   "source": "huggingface"
-  },
-  {
-   "keyword": "black-forest-labs/flung-8b",
-   "score": 558,
-   "desc": "4,878 downloads · 558 likes",
-   "url": "https://huggingface.co/black-forest-labs/flung-8b",
    "source": "huggingface"
   }
  ],
  "datasets": [
   {
    "keyword": "📊 Vyber07/cyber-security",
-   "score": 3106,
+   "score": 3199,
    "desc": "Trending Dataset",
    "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
    "source": "huggingface"
@@ -284,24 +284,10 @@
  ],
  "products": [
   {
-   "keyword": "Claude Explore",
+   "keyword": "Tabifai",
    "score": 0,
    "desc": "",
-   "url": "https://www.producthunt.com/products/claude-explore",
-   "source": "producthunt"
-  },
-  {
-   "keyword": "Brandfetch for ChatGPT",
-   "score": 0,
-   "desc": "",
-   "url": "https://www.producthunt.com/products/brandfetch",
-   "source": "producthunt"
-  },
-  {
-   "keyword": "Claude Duet",
-   "score": 0,
-   "desc": "",
-   "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+   "url": "https://www.producthunt.com/products/tabifai",
    "source": "producthunt"
   }
  ],
@@ -379,80 +365,80 @@
  ],
  "repos": [
   {
+   "keyword": "twobirdsfly/Hentai-Park",
+   "score": 1638,
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "source": "github"
+  },
+  {
+   "keyword": "BaaRai/ARTEX",
+   "score": 1501,
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community contin",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "source": "github"
+  },
+  {
+   "keyword": "cloudflare/security-audit-skill",
+   "score": 1418,
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "source": "github"
+  },
+  {
+   "keyword": "sponsors/mksglu",
+   "score": 1273,
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%",
+   "url": "https://github.com/sponsors/mksglu",
+   "source": "github"
+  },
+  {
+   "keyword": "sponsors/DietrichGebert",
+   "score": 1110,
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "url": "https://github.com/sponsors/DietrichGebert",
+   "source": "github"
+  },
+  {
    "keyword": "langbot-app/LangBot",
-   "score": 1555,
+   "score": 926,
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram",
    "url": "https://github.com/langbot-app/LangBot",
    "source": "github"
   },
   {
-   "keyword": "XiaomingX/ai-money-maker-handbook",
-   "score": 1312,
-   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for",
-   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-   "source": "github"
-  },
-  {
-   "keyword": "hindsightai/hindsight",
-   "score": 1288,
-   "desc": "Hindsight: Agent Memory That Learns",
-   "url": "https://github.com/hindsightai/hindsight",
-   "source": "github"
-  },
-  {
    "keyword": "sponsors/zed-industries",
-   "score": 1078,
+   "score": 648,
    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
    "url": "https://github.com/sponsors/zed-industries",
    "source": "github"
   },
   {
    "keyword": "koala73/worldmonitor",
-   "score": 673,
+   "score": 608,
    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping ch",
    "url": "https://github.com/koala73/worldmonitor",
    "source": "github"
   },
   {
-   "keyword": "sponsors/DietrichGebert",
-   "score": 645,
-   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "url": "https://github.com/sponsors/DietrichGebert",
+   "keyword": "NousResearch/hermes-agent",
+   "score": 336,
+   "desc": "The agent that grows with you",
+   "url": "https://github.com/NousResearch/hermes-agent",
    "source": "github"
   },
   {
-   "keyword": "sponsors/mksglu",
-   "score": 469,
-   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%",
-   "url": "https://github.com/sponsors/mksglu",
+   "keyword": "weave-os/router",
+   "score": 293,
+   "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoin",
+   "url": "https://github.com/weave-os/router",
    "source": "github"
   },
   {
-   "keyword": "cloudflare/security-audit-skill",
-   "score": 453,
-   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "source": "github"
-  },
-  {
-   "keyword": "MiniMax-AI/minimax-code",
-   "score": 413,
-   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-   "url": "https://github.com/MiniMax-AI/minimax-code",
-   "source": "github"
-  },
-  {
-   "keyword": "forcedotcom/sf-skills",
-   "score": 213,
-   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible wi",
-   "url": "https://github.com/forcedotcom/sf-skills",
-   "source": "github"
-  },
-  {
-   "keyword": "KKKKhazix/khazix-skills",
-   "score": 175,
-   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude ",
-   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "keyword": "CopilotKit/OpenBot",
+   "score": 223,
+   "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack:",
+   "url": "https://github.com/CopilotKit/OpenBot",
    "source": "github"
   }
  ],
@@ -601,140 +587,140 @@
  "skills": [
   {
    "keyword": "⚡ mattpocock/skills",
-   "score": 344815,
+   "score": 345383,
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/mattpocock/skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ obra/superpowers",
-   "score": 336254,
+   "score": 336695,
    "desc": "An agentic skills framework & software development methodology that works.",
    "url": "https://github.com/obra/superpowers",
    "source": "skills"
   },
   {
    "keyword": "⚡ affaan-m/ECC",
-   "score": 321136,
+   "score": 321588,
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
    "url": "https://github.com/affaan-m/ECC",
    "source": "skills"
   },
   {
    "keyword": "⚡ anthropics/skills",
-   "score": 206990,
+   "score": 207283,
    "desc": "Public repository for Agent Skills",
    "url": "https://github.com/anthropics/skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ Shubhamsaboo/awesome-llm-apps",
-   "score": 147627,
+   "score": 147712,
    "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "source": "skills"
   },
   {
    "keyword": "⚡ Leonxlnx/taste-skill",
-   "score": 128196,
+   "score": 128560,
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "url": "https://github.com/Leonxlnx/taste-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ JuliusBrussee/caveman",
-   "score": 126152,
+   "score": 126308,
    "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "url": "https://github.com/JuliusBrussee/caveman",
    "source": "skills"
   },
   {
    "keyword": "⚡ addyosmani/agent-skills",
-   "score": 124134,
+   "score": 124299,
    "desc": "Production-grade engineering skills for AI coding agents.",
    "url": "https://github.com/addyosmani/agent-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ tt-a1i/archify",
-   "score": 107746,
+   "score": 108457,
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro",
    "url": "https://github.com/tt-a1i/archify",
    "source": "skills"
   },
   {
    "keyword": "⚡ OpenMontageInc/OpenMontage",
-   "score": 86990,
+   "score": 87133,
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn",
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "source": "skills"
   },
   {
    "keyword": "⚡ bytedance/deer-flow",
-   "score": 86373,
+   "score": 86385,
    "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and ",
    "url": "https://github.com/bytedance/deer-flow",
    "source": "skills"
   },
   {
    "keyword": "⚡ cloudflare/security-audit-skill",
-   "score": 84553,
+   "score": 85883,
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "url": "https://github.com/cloudflare/security-audit-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ mvanhorn/last30days-skill",
-   "score": 83433,
+   "score": 83704,
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ blader/humanizer",
-   "score": 79439,
+   "score": 79789,
    "desc": "Agent skill that removes signs of AI-generated writing from text",
    "url": "https://github.com/blader/humanizer",
    "source": "skills"
   },
   {
    "keyword": "⚡ ayghri/i-have-adhd",
-   "score": 66045,
+   "score": 66160,
    "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "url": "https://github.com/ayghri/i-have-adhd",
    "source": "skills"
   },
   {
    "keyword": "⚡ coreyhaines31/marketingskills",
-   "score": 65745,
+   "score": 65896,
    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "url": "https://github.com/coreyhaines31/marketingskills",
    "source": "skills"
   },
   {
    "keyword": "⚡ K-Dense-AI/scientific-agent-skills",
-   "score": 60258,
+   "score": 60337,
    "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ski",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ hesreallyhim/awesome-claude-code",
-   "score": 59826,
+   "score": 59900,
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from th",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "source": "skills"
   },
   {
    "keyword": "⚡ obsidianmd/obsidian-skills",
-   "score": 58065,
+   "score": 58282,
    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ sickn33/agentic-awesome-skills",
-   "score": 51340,
+   "score": 51384,
    "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan p",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "source": "skills"
@@ -823,7 +809,7 @@
    "score": 0
   },
   {
-   "word": "LangBot",
+   "word": "Hentai-Park",
    "count": 1,
    "sources": [
     "GitHub"
@@ -832,7 +818,7 @@
    "score": 0
   },
   {
-   "word": "ai-money-maker-handbook",
+   "word": "ARTEX",
    "count": 1,
    "sources": [
     "GitHub"
@@ -841,7 +827,7 @@
    "score": 0
   },
   {
-   "word": "hindsight",
+   "word": "security-audit-skill",
    "count": 1,
    "sources": [
     "GitHub"
@@ -850,25 +836,7 @@
    "score": 0
   },
   {
-   "word": "Claude Explore",
-   "count": 1,
-   "sources": [
-    "PH"
-   ],
-   "cross": false,
-   "score": 0
-  },
-  {
-   "word": "Brandfetch for ChatGPT",
-   "count": 1,
-   "sources": [
-    "PH"
-   ],
-   "cross": false,
-   "score": 0
-  },
-  {
-   "word": "Claude Duet",
+   "word": "Tabifai",
    "count": 1,
    "sources": [
     "PH"
