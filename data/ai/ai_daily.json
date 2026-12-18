@@ -1,110 +1,110 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T04:46:11.072588+00:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T04:03:10.985380+00:00",
  "models": [
   {
    "keyword": "Lightricks/LTX-2.5",
-   "score": 15993,
-   "desc": "3,327,061 downloads · 15993 likes",
+   "score": 16145,
+   "desc": "3,390,345 downloads · 16145 likes",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
    "source": "huggingface"
   },
   {
    "keyword": "Qwen/Qwen4-35B-A3B",
-   "score": 10209,
-   "desc": "355,962 downloads · 10209 likes",
+   "score": 10465,
+   "desc": "378,565 downloads · 10465 likes",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "source": "huggingface"
   },
   {
    "keyword": "unsloth/Qwen4-35B-A3B-GGUF",
-   "score": 4160,
-   "desc": "33,426,285 downloads · 4160 likes",
+   "score": 4287,
+   "desc": "34,959,868 downloads · 4287 likes",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "source": "huggingface"
   },
   {
    "keyword": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "score": 4066,
-   "desc": "13,017,502 downloads · 4066 likes",
+   "score": 4227,
+   "desc": "13,846,172 downloads · 4227 likes",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "source": "huggingface"
   },
   {
    "keyword": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "score": 3321,
-   "desc": "44,508 downloads · 3321 likes",
+   "score": 3638,
+   "desc": "66,827 downloads · 3638 likes",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "source": "huggingface"
   },
   {
    "keyword": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "score": 2378,
-   "desc": "5,044,120 downloads · 2378 likes",
+   "score": 2473,
+   "desc": "5,480,647 downloads · 2473 likes",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "source": "huggingface"
   },
   {
-   "keyword": "Nanbeige/Nanbeige4.3-3B",
-   "score": 1662,
-   "desc": "16,770 downloads · 1662 likes",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-   "source": "huggingface"
-  },
-  {
    "keyword": "ideogram-ai/Ideogram-4.6-dev",
-   "score": 1316,
-   "desc": "8,624 downloads · 1316 likes",
+   "score": 1363,
+   "desc": "9,175 downloads · 1363 likes",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "source": "huggingface"
   },
   {
    "keyword": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-   "score": 1152,
-   "desc": "409,761 downloads · 1152 likes",
+   "score": 1263,
+   "desc": "431,816 downloads · 1263 likes",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
    "source": "huggingface"
   },
   {
    "keyword": "ACE-Music/ACE-Music-V1-Flash",
-   "score": 994,
-   "desc": "7,849 downloads · 994 likes",
+   "score": 1098,
+   "desc": "9,008 downloads · 1098 likes",
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
    "source": "huggingface"
   },
   {
+   "keyword": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "score": 905,
+   "desc": "0 downloads · 905 likes",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "huggingface"
+  },
+  {
    "keyword": "ukisai/Swift-Qwen4-35B-A3B",
-   "score": 635,
-   "desc": "4,901 downloads · 635 likes",
+   "score": 696,
+   "desc": "5,602 downloads · 696 likes",
    "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
    "source": "huggingface"
   },
   {
-   "keyword": "BILGEM-AI/Bilge-9B-base",
-   "score": 612,
-   "desc": "6,670 downloads · 612 likes",
-   "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+   "keyword": "SteelmanLabs/Dexter-1-0.8B",
+   "score": 638,
+   "desc": "3,645 downloads · 638 likes",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
    "source": "huggingface"
   }
  ],
  "datasets": [
   {
    "keyword": "📊 Vyber07/cyber-security",
-   "score": 3503,
+   "score": 3573,
    "desc": "Trending Dataset",
    "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
    "source": "huggingface"
   },
   {
    "keyword": "📊 google/physical-engineerings-last-exam",
-   "score": 811,
+   "score": 855,
    "desc": "Trending Dataset",
    "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
    "source": "huggingface"
   },
   {
    "keyword": "📊 harness-hub/UltraTerminal",
-   "score": 671,
+   "score": 712,
    "desc": "Trending Dataset",
    "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
    "source": "huggingface"
@@ -112,189 +112,111 @@
  ],
  "papers": [
   {
-   "keyword": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+   "keyword": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
    "score": 0,
-   "desc": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating l",
-   "url": "http://arxiv.org/abs/2612.26367v1",
+   "desc": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource",
+   "url": "http://arxiv.org/abs/2612.27806v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+   "keyword": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
    "score": 0,
-   "desc": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, ",
-   "url": "http://arxiv.org/abs/2612.26359v1",
+   "desc": "Floor-plan generation in architecture has focused largely on single-storey houses and apartments. La",
+   "url": "http://arxiv.org/abs/2612.27786v1",
    "source": "arxiv"
   },
   {
-   "keyword": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
+   "keyword": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
    "score": 0,
-   "desc": "Direct decision models based on candidate matching operate over explicit answer options in the input",
-   "url": "http://arxiv.org/abs/2612.26357v1",
+   "desc": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, cr",
+   "url": "http://arxiv.org/abs/2612.27764v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+   "keyword": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
    "score": 0,
-   "desc": "Human values are not single labels, but distributions: they vary across individuals, contexts, and t",
-   "url": "http://arxiv.org/abs/2612.26341v1",
+   "desc": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assist",
+   "url": "http://arxiv.org/abs/2612.27759v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Structural Limits of Parallel Search in Continuous Chain-of-Thought",
+   "keyword": "BSM Atlas: Forces and Matter Beyond the Standard Model",
    "score": 0,
-   "desc": "We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to reso",
-   "url": "http://arxiv.org/abs/2612.26327v1",
+   "desc": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point f",
+   "url": "http://arxiv.org/abs/2612.27739v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples",
+   "keyword": "Inference Scaling",
    "score": 0,
-   "desc": "Prioritizing hard training samples improves classifier generalization on real data, which has motiva",
-   "url": "http://arxiv.org/abs/2612.26309v1",
+   "desc": "Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naiv",
+   "url": "http://arxiv.org/abs/2612.27736v1",
    "source": "arxiv"
   },
   {
-   "keyword": "NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome",
+   "keyword": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
    "score": 0,
-   "desc": "Scene Graph Generation (SGG) has become an important task in computer vision, with applications span",
-   "url": "http://arxiv.org/abs/2612.26301v1",
+   "desc": "Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, ",
+   "url": "http://arxiv.org/abs/2612.27733v1",
    "source": "arxiv"
   },
   {
-   "keyword": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
+   "keyword": "SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews",
    "score": 0,
-   "desc": "Fetal heart rate (FHR) monitoring is widely used to assess fetal well-being, yet its predictive valu",
-   "url": "http://arxiv.org/abs/2612.26290v1",
+   "desc": "In systematic reviews, data extracted by one reviewer contain more errors than data extracted by two",
+   "url": "http://arxiv.org/abs/2612.27714v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+   "keyword": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
    "score": 0,
-   "desc": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities",
-   "url": "http://arxiv.org/abs/2612.26283v1",
+   "desc": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are ",
+   "url": "http://arxiv.org/abs/2612.27713v1",
    "source": "arxiv"
   },
   {
-   "keyword": "SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning",
+   "keyword": "Chigusa: Efficient Multiprogramming for Local Generative AI Applications with Cooperative Runtimes",
    "score": 0,
-   "desc": "Continual learning (CL) aims to adapt models to evolving tasks while preserving previously acquired ",
-   "url": "http://arxiv.org/abs/2612.26269v1",
+   "desc": "Users increasingly run generative AI (GenAI) inference on personal devices for cost, latency, and pr",
+   "url": "http://arxiv.org/abs/2612.27712v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Variational Wrapper for Predictive Resampling",
+   "keyword": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
    "score": 0,
-   "desc": "Predictive resampling can enable principled uncertainty quantification for neural networks by repeat",
-   "url": "http://arxiv.org/abs/2612.26240v1",
+   "desc": "Language-model coders that score research documentation are often validated against a few human labe",
+   "url": "http://arxiv.org/abs/2612.27710v1",
    "source": "arxiv"
   },
   {
-   "keyword": "Predicting a National Survey Without Its Data",
+   "keyword": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
    "score": 0,
-   "desc": "We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populat",
-   "url": "http://arxiv.org/abs/2612.26238v1",
+   "desc": "Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust s",
+   "url": "http://arxiv.org/abs/2612.27692v1",
    "source": "arxiv"
   }
  ],
- "robotics": [
-  {
-   "keyword": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
-   "score": 0,
-   "desc": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate",
-   "url": "http://arxiv.org/abs/2612.26362v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
-   "score": 0,
-   "desc": "Vision-language models (VLMs) are increasingly used to generate robot control programs from natural ",
-   "url": "http://arxiv.org/abs/2612.26338v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "Robust Leveling Control for a Mobile Free-Floating Testbed",
-   "score": 0,
-   "desc": "Free-floating space robotics missions, including active debris removal (ADR) and on-orbit servicing ",
-   "url": "http://arxiv.org/abs/2612.26312v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "Overtaking at Highway Speed: A Maneuver-Aware Decision Layer for Autoware",
-   "score": 0,
-   "desc": "Overtaking on a multi-lane highway requires an autonomous vehicle to decide when to leave its lane, ",
-   "url": "http://arxiv.org/abs/2612.26305v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks",
-   "score": 0,
-   "desc": "Most robotic manipulation benchmarks evaluate short-horizon execution on tidy tabletops where target",
-   "url": "http://arxiv.org/abs/2612.26252v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
-   "score": 0,
-   "desc": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: rob",
-   "url": "http://arxiv.org/abs/2612.26246v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "APSNet: Adaptive Priority Safety Network for Safety-Critical Control with Multiple Constraints",
-   "score": 0,
-   "desc": "In safety-critical control, several constraints with the same prescribed priority may differ in urge",
-   "url": "http://arxiv.org/abs/2612.26229v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "Single-Hydrophone Multi-Vessel TDOA Estimation Using AIS-Derived Information under Lloyd's-Mirror Interference",
-   "score": 0,
-   "desc": "Single-hydrophone extraction of time-difference-of-arrival (TDOA) trajectory is feasible for an isol",
-   "url": "http://arxiv.org/abs/2612.26188v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials",
-   "score": 0,
-   "desc": "Wheat stripe rust causes significant yield losses worldwide, yet resistance assessment in breeding t",
-   "url": "http://arxiv.org/abs/2612.26173v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections",
-   "score": 0,
-   "desc": "In Human-Interactive Robot Learning (HIRL), a person supervises a robot and provides feedback it use",
-   "url": "http://arxiv.org/abs/2612.26165v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "LLM$^{2}$RBTP: Verified Multi-Robot Behavior Tree Planning and Runtime Adaptation",
-   "score": 0,
-   "desc": "Heterogeneous robot teams need policies that respect capabilities, dependencies, and resources while",
-   "url": "http://arxiv.org/abs/2612.26157v1",
-   "source": "robotics"
-  },
-  {
-   "keyword": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
-   "score": 0,
-   "desc": "Robots are usually developed in a line, which we call Build-then-Learning: a mechanism is designed, ",
-   "url": "http://arxiv.org/abs/2612.26141v1",
-   "source": "robotics"
-  }
- ],
+ "robotics": [],
  "products": [
   {
-   "keyword": "AIDesigner Desktop",
+   "keyword": "Metergraph Fine Tuned Models",
    "score": 0,
    "desc": "",
-   "url": "https://www.producthunt.com/products/aidesigner",
+   "url": "https://www.producthunt.com/products/metergraph",
    "source": "producthunt"
   },
   {
-   "keyword": "viewtower.ai",
+   "keyword": "Gemini Live 1 & Gemini Live Duplex 1",
    "score": 0,
    "desc": "",
-   "url": "https://www.producthunt.com/products/viewtower-ai",
+   "url": "https://www.producthunt.com/products/google",
+   "source": "producthunt"
+  },
+  {
+   "keyword": "Gemini Decision 2",
+   "score": 0,
+   "desc": "",
+   "url": "https://www.producthunt.com/products/gemini-6",
    "source": "producthunt"
   }
  ],
@@ -373,72 +295,65 @@
  "repos": [
   {
    "keyword": "BitterSecurity/Decepticon",
-   "score": 2614,
+   "score": 1419,
    "desc": "Autonomous Hacking Agent for Red Team",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "source": "github"
   },
   {
-   "keyword": "heygen-com/hyperframes",
-   "score": 2118,
-   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free S",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "source": "github"
-  },
-  {
    "keyword": "sponsors/mattpocock",
-   "score": 1313,
+   "score": 1347,
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/sponsors/mattpocock",
    "source": "github"
   },
   {
-   "keyword": "horizon-rust/horizon",
-   "score": 1040,
-   "desc": "Minecraft 26.3 rewritten in Rust.",
-   "url": "https://github.com/horizon-rust/horizon",
-   "source": "github"
-  },
-  {
-   "keyword": "sponsors/danieldaeschle",
-   "score": 825,
-   "desc": "A fast, native Microsoft Teams chat client.",
-   "url": "https://github.com/sponsors/danieldaeschle",
-   "source": "github"
-  },
-  {
    "keyword": "shanraisshan/claude-code-best-practice",
-   "score": 753,
+   "score": 1265,
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "source": "github"
   },
   {
    "keyword": "openai/plugins",
-   "score": 620,
+   "score": 1248,
    "desc": "OpenAI Plugins",
    "url": "https://github.com/openai/plugins",
    "source": "github"
   },
   {
-   "keyword": "jamwithai/production-agentic-rag-course",
-   "score": 173,
-   "desc": "",
-   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "keyword": "sponsors/danieldaeschle",
+   "score": 670,
+   "desc": "A fast, native Microsoft Teams chat client.",
+   "url": "https://github.com/sponsors/danieldaeschle",
+   "source": "github"
+  },
+  {
+   "keyword": "sponsors/obra",
+   "score": 571,
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "url": "https://github.com/sponsors/obra",
    "source": "github"
   },
   {
    "keyword": "aquasecurity/trivy",
-   "score": 48,
+   "score": 369,
    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
    "url": "https://github.com/aquasecurity/trivy",
    "source": "github"
   },
   {
-   "keyword": "sponsors/vllm-project",
-   "score": 6,
-   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-   "url": "https://github.com/sponsors/vllm-project",
+   "keyword": "google-gemini/gemini-skills",
+   "score": 265,
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "source": "github"
+  },
+  {
+   "keyword": "commaai/openpilot",
+   "score": 218,
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported car",
+   "url": "https://github.com/commaai/openpilot",
    "source": "github"
   }
  ],
@@ -446,140 +361,140 @@
  "skills": [
   {
    "keyword": "⚡ mattpocock/skills",
-   "score": 349862,
+   "score": 351049,
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "url": "https://github.com/mattpocock/skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ obra/superpowers",
-   "score": 339274,
+   "score": 339889,
    "desc": "An agentic skills framework & software development methodology that works.",
    "url": "https://github.com/obra/superpowers",
    "source": "skills"
   },
   {
    "keyword": "⚡ affaan-m/ECC",
-   "score": 324011,
+   "score": 324420,
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencod",
    "url": "https://github.com/affaan-m/ECC",
    "source": "skills"
   },
   {
    "keyword": "⚡ anthropics/skills",
-   "score": 208799,
+   "score": 209132,
    "desc": "Public repository for Agent Skills",
    "url": "https://github.com/anthropics/skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ Shubhamsaboo/awesome-llm-apps",
-   "score": 148292,
+   "score": 148376,
    "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "source": "skills"
   },
   {
    "keyword": "⚡ Leonxlnx/taste-skill",
-   "score": 130051,
+   "score": 130484,
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "url": "https://github.com/Leonxlnx/taste-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ JuliusBrussee/caveman",
-   "score": 127120,
+   "score": 127320,
    "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "url": "https://github.com/JuliusBrussee/caveman",
    "source": "skills"
   },
   {
    "keyword": "⚡ addyosmani/agent-skills",
-   "score": 125333,
+   "score": 125509,
    "desc": "Production-grade engineering skills for AI coding agents.",
    "url": "https://github.com/addyosmani/agent-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ tt-a1i/archify",
-   "score": 111545,
+   "score": 111931,
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro",
    "url": "https://github.com/tt-a1i/archify",
    "source": "skills"
   },
   {
    "keyword": "⚡ cloudflare/security-audit-skill",
-   "score": 88349,
+   "score": 88612,
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "url": "https://github.com/cloudflare/security-audit-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ bytedance/deer-flow",
-   "score": 86544,
+   "score": 86591,
    "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and ",
    "url": "https://github.com/bytedance/deer-flow",
    "source": "skills"
   },
   {
    "keyword": "⚡ mvanhorn/last30days-skill",
-   "score": 85149,
+   "score": 85425,
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "url": "https://github.com/mvanhorn/last30days-skill",
    "source": "skills"
   },
   {
    "keyword": "⚡ blader/humanizer",
-   "score": 81556,
+   "score": 81894,
    "desc": "Agent skill that removes signs of AI-generated writing from text",
    "url": "https://github.com/blader/humanizer",
    "source": "skills"
   },
   {
-   "keyword": "⚡ ayghri/i-have-adhd",
-   "score": 66799,
-   "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "url": "https://github.com/ayghri/i-have-adhd",
-   "source": "skills"
-  },
-  {
    "keyword": "⚡ coreyhaines31/marketingskills",
-   "score": 66775,
+   "score": 66933,
    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "url": "https://github.com/coreyhaines31/marketingskills",
    "source": "skills"
   },
   {
+   "keyword": "⚡ ayghri/i-have-adhd",
+   "score": 66931,
+   "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "source": "skills"
+  },
+  {
    "keyword": "⚡ K-Dense-AI/scientific-agent-skills",
-   "score": 60778,
+   "score": 60872,
    "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ski",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ hesreallyhim/awesome-claude-code",
-   "score": 60175,
+   "score": 60251,
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from th",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "source": "skills"
   },
   {
    "keyword": "⚡ obsidianmd/obsidian-skills",
-   "score": 59089,
+   "score": 59184,
    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ sickn33/agentic-awesome-skills",
-   "score": 51627,
+   "score": 51676,
    "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan p",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "source": "skills"
   },
   {
    "keyword": "⚡ jeecgboot/JeecgBoot",
-   "score": 48814,
+   "score": 48823,
    "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台",
    "url": "https://github.com/jeecgboot/JeecgBoot",
    "source": "skills"
@@ -614,7 +529,7 @@
    "score": 20
   },
   {
-   "word": "Agents Design Real Machines",
+   "word": "Loghub",
    "count": 1,
    "sources": [
     "arXiv"
@@ -623,7 +538,7 @@
    "score": 0
   },
   {
-   "word": "Reference-Free Benchmark",
+   "word": "Aligned Observability Benchmark",
    "count": 1,
    "sources": [
     "arXiv"
@@ -632,7 +547,7 @@
    "score": 0
   },
   {
-   "word": "Mechanical Assemblies",
+   "word": "Agentic Cloud Systems",
    "count": 1,
    "sources": [
     "arXiv"
@@ -677,15 +592,6 @@
    "score": 0
   },
   {
-   "word": "hyperframes",
-   "count": 1,
-   "sources": [
-    "GitHub"
-   ],
-   "cross": false,
-   "score": 0
-  },
-  {
    "word": "mattpocock",
    "count": 1,
    "sources": [
@@ -695,7 +601,16 @@
    "score": 0
   },
   {
-   "word": "AIDesigner Desktop",
+   "word": "claude-code-best-practice",
+   "count": 1,
+   "sources": [
+    "GitHub"
+   ],
+   "cross": false,
+   "score": 0
+  },
+  {
+   "word": "Metergraph Fine Tuned Models",
    "count": 1,
    "sources": [
     "PH"
@@ -704,7 +619,16 @@
    "score": 0
   },
   {
-   "word": "viewtower.ai",
+   "word": "Gemini Live 1 & Gemini Live Duplex 1",
+   "count": 1,
+   "sources": [
+    "PH"
+   ],
+   "cross": false,
+   "score": 0
+  },
+  {
+   "word": "Gemini Decision 2",
    "count": 1,
    "sources": [
     "PH"
